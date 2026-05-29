@@ -1,0 +1,10 @@
+{
+	"InstallScripts" : 
+	[
+		"D:/\u8f85\u5bfc/\u8ba1\u7b97\u673a\u56fe\u5f62\u5b66/build_codex_verify_offline/cmake_install.cmake",
+		"D:/\u8f85\u5bfc/\u8ba1\u7b97\u673a\u56fe\u5f62\u5b66/build_codex_verify_offline/_deps/glfw-build/cmake_install.cmake",
+		"D:/\u8f85\u5bfc/\u8ba1\u7b97\u673a\u56fe\u5f62\u5b66/build_codex_verify_offline/_deps/glfw-build/src/cmake_install.cmake",
+		"D:/\u8f85\u5bfc/\u8ba1\u7b97\u673a\u56fe\u5f62\u5b66/build_codex_verify_offline/_deps/glad-build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

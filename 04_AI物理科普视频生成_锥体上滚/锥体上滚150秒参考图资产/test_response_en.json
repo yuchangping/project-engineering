@@ -1,0 +1,1 @@
+{"error":{"message":"auth_not_found: no auth available (providers=codex, model=gpt-5.4-mini)","type":"server_error","param":"","code":"internal_server_error"}}

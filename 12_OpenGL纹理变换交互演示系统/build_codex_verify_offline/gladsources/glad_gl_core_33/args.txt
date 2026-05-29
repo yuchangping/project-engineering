@@ -1,0 +1,1 @@
+--out-path D:/辅导/计算机图形学/build_codex_verify_offline/gladsources/glad_gl_core_33 --api gl:core=3.3 --reproducible c 

@@ -1,0 +1,11 @@
+长平，这是上次的这个任务，后来当天还是没来得及提交，以上是截止到目前的进展情况，已完成了环境配置 和通过了第一题。现在卡在了第二道题目（第二题：lsm_table表这里过不去。逻辑代码实现了，但是后边的lsm引擎这里代码还要继续调）
+题目可做miniob-2025 的， https://open.oceanbase.com/train/detail/17?questionId=600060
+今天的实验，应在完成之前 basic的基础上，完成训练营中的 drop、update。
+https://open.oceanbase.com/train/detail/17?questionId=600060  miniOB-2025训练营
+https://oceanbase.github.io/miniob/  miniOB训练营资料
+https://open.oceanbase.com/activities/4921877?id=4921946  视频教程
+https://ask.oceanbase.com/t/topic/35600371 MiniOB drop-table 实现详解
+今天完成训练营 https://open.oceanbase.com/train/detail/17?questionId=600060 中的第4题 date , 参考：
+https://open.oceanbase.com/activities/4921877?id=4921946  视频中 date类型解析
+https://ask.oceanbase.com/t/topic/35600379  论坛中 date解析
+今天完成训练营 https://open.oceanbase.com/train/detail/17?questionId=600060 中的第5题 join-tales

@@ -1,0 +1,60 @@
+# Secrets
+apikey.txt
+*apikey*.txt
+*.env
+.env*
+*secret*
+*token*
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
+*.tmp
+*.temp
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Node / web
+node_modules/
+dist/
+.next/
+.nuxt/
+
+# Build outputs and generated binaries
+build/
+Debug/
+Release/
+x64/
+x86/
+*.o
+*.obj
+*.exe
+*.dll
+*.pdb
+*.ilk
+*.idb
+*.dep
+*.crf
+*.axf
+*.hex
+*.map
+*.lst
+*.lnp
+
+# MATLAB/Simulink generated caches
+slprj/
+*.asv
+*.autosave
+_slx_inspect/
+
+# Local generated output folders
+output/
+outputs/
+*.log

@@ -1,0 +1,1 @@
+{"error":{"message":"images endpoint requires an image model, got \"gpt-5.4-mini\"","type":"invalid_request_error","param":"","code":null}}

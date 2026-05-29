@@ -1,0 +1,29 @@
+// 原来的变量 key_1 记得初始化为 1
+// key_1 = 1;
+
+while(1)
+{
+  // 1. 检测按键是否按下（高电平 = 按下）
+  if(GPIO_ReadPin(CW_GPIOB, GPIO_PIN_4) == GPIO_Pin_SET)
+  {
+    if(key_1 == 1)  // 只有上一次是松开状态，才处理这次按下
+    {
+      delay(10);     // 消抖延时
+      // 再次确认按键确实按下了
+      if(GPIO_ReadPin(CW_GPIOB, GPIO_PIN_4) == GPIO_Pin_SET)
+      {
+        key_1 = 0;       // 标记：已经按下并处理过
+        PB01_TOG();      // 【按下就翻转 LED】
+      }
+    }
+  }
+  // 2. 检测按键松开
+  else
+  {
+    delay(10);     // 消抖
+    if(GPIO_ReadPin(CW_GPIOB, GPIO_PIN_4) == GPIO_Pin_RESET)
+    {
+      key_1 = 1;   // 标记：已松开，等待下一次按下
+    }
+  }
+}

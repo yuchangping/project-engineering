@@ -1,0 +1,301 @@
+#include "mbed.h"
+
+// ================== 引脚配置 ==================
+#define TRIG_PIN D10
+#define ECHO_PIN D2
+#define TEMP_PIN D9
+#define BUTTON_PIN D4
+#define BUZZER_PIN D6
+#define LED_RED D3
+#define LED_YELLOW A0
+#define LED_GREEN A1
+#define I2C_SDA D11
+#define I2C_SCL D12
+#define LCD_ADDR 0x27   // 试这个，不行改0x3F
+
+// ================== 简易LCD类 ==================
+class SimpleLCD {
+private:
+    I2C& _i2c;
+    int _addr;
+    
+    void write_byte(uint8_t data, uint8_t mode) {
+        // mode: 0=command, 1=data
+        uint8_t high = (data & 0xF0) | mode | 0x08;  // 0x08 = backlight on
+        uint8_t low = ((data << 4) & 0xF0) | mode | 0x08;
+        uint8_t buf[4] = {high, high | 0x04, high & 0xFB, high};  // enable pulse
+        _i2c.write(_addr, (char*)buf, 4);
+        wait_us(50);
+        buf[0] = low; buf[1] = low | 0x04; buf[2] = low & 0xFB; buf[3] = low;
+        _i2c.write(_addr, (char*)buf, 4);
+        wait_us(50);
+    }
+    
+public:
+    SimpleLCD(I2C& i2c, int addr) : _i2c(i2c), _addr(addr) {}
+    
+    void init() {
+        wait_us(50000);
+        write_byte(0x30, 0);  // 8-bit mode
+        wait_us(5000);
+        write_byte(0x30, 0);
+        wait_us(200);
+        write_byte(0x30, 0);
+        write_byte(0x20, 0);  // 4-bit mode
+        
+        // 初始化命令
+        write_byte(0x28, 0);  // 2 lines, 5x8 dots
+        write_byte(0x08, 0);  // display off
+        write_byte(0x01, 0);  // clear
+        wait_us(2000);
+        write_byte(0x06, 0);  // entry mode
+        write_byte(0x0C, 0);  // display on, cursor off
+    }
+    
+    void clear() {
+        write_byte(0x01, 0);
+        wait_us(2000);
+    }
+    
+    void setCursor(int col, int row) {
+        int addr = 0x80 + (row * 0x40) + col;
+        write_byte(addr, 0);
+    }
+    
+    void print(const char* str) {
+        while(*str) {
+            write_byte(*str++, 1);
+        }
+    }
+};
+
+// ================== 全局对象 ==================
+DigitalOut trig(TRIG_PIN);
+InterruptIn echo(ECHO_PIN);
+DigitalIn button(BUTTON_PIN, PullUp);
+DigitalOut buzzer(BUZZER_PIN);
+DigitalOut ledRed(LED_RED);
+DigitalOut ledYellow(LED_YELLOW);
+DigitalOut ledGreen(LED_GREEN);
+I2C i2c(I2C_SDA, I2C_SCL);
+SimpleLCD lcd(i2c, LCD_ADDR);  // 用自写类，无库依赖
+
+// ================== 全局变量 ==================
+volatile float distance_cm = 0.0f;
+volatile float temperature_c = 25.0f;
+volatile bool systemActive = true;
+volatile uint32_t echo_start = 0;
+volatile uint32_t echo_end = 0;
+volatile bool echo_received = false;
+
+// ================== 中断处理 ==================
+void on_echo_rise() {
+    echo_start = us_ticker_read();
+}
+
+void on_echo_fall() {
+    echo_end = us_ticker_read();
+    echo_received = true;
+}
+
+// ================== DS18B20 ==================
+class DS18B20 {
+private:
+    DigitalInOut _pin;
+    Timer _t;
+    
+    void delay_us(int us) {
+        _t.reset();
+        _t.start();
+        while(_t.read_us() < us);
+        _t.stop();
+    }
+    
+    bool reset() {
+        _pin.output();
+        _pin = 0;
+        delay_us(480);
+        _pin.input();
+        delay_us(70);
+        int presence = _pin.read();
+        delay_us(410);
+        return presence == 0;
+    }
+    
+    void write_bit(int bit) {
+        _pin.output();
+        _pin = 0;
+        delay_us(2);
+        if(bit) _pin = 1;
+        delay_us(60);
+        _pin = 1;
+        delay_us(2);
+    }
+    
+    int read_bit() {
+        _pin.output();
+        _pin = 0;
+        delay_us(2);
+        _pin.input();
+        delay_us(10);
+        int bit = _pin.read();
+        delay_us(50);
+        return bit;
+    }
+    
+    void write_byte(char data) {
+        for(int i = 0; i < 8; i++) {
+            write_bit(data & 0x01);
+            data >>= 1;
+        }
+    }
+    
+    char read_byte() {
+        char data = 0;
+        for(int i = 0; i < 8; i++) {
+            data |= (read_bit() << i);
+        }
+        return data;
+    }
+    
+public:
+    DS18B20(PinName pin) : _pin(pin) {
+        _pin.input();
+        _pin.mode(PullUp);
+    }
+    
+    bool get_temperature(float *tempC) {
+        if(!reset()) return false;
+        write_byte(0xCC);
+        write_byte(0x44);
+        delay_us(750);
+        
+        if(!reset()) return false;
+        write_byte(0xCC);
+        write_byte(0xBE);
+        
+        uint8_t tempL = read_byte();
+        uint8_t tempH = read_byte();
+        int16_t raw = (tempH << 8) | tempL;
+        *tempC = raw * 0.0625f;
+        return true;
+    }
+};
+
+DS18B20 ds_sensor(TEMP_PIN);
+
+// ================== 测距 ==================
+void measure_distance() {
+    trig = 0;
+    wait_us(2);
+    trig = 1;
+    wait_us(10);
+    trig = 0;
+    
+    echo_received = false;
+    uint32_t timeout_start = us_ticker_read();
+    while(!echo_received && (us_ticker_read() - timeout_start) < 50000) {
+        wait_us(10);
+    }
+    
+    if(echo_received) {
+        uint32_t duration = echo_end - echo_start;
+        float speed_of_sound = 331.4f + (0.606f * temperature_c);
+        distance_cm = (duration * speed_of_sound) / 20000.0f;
+        if(distance_cm < 2.0f) distance_cm = 2.0f;
+        if(distance_cm > 400.0f) distance_cm = 400.0f;
+    } else {
+        distance_cm = -1.0f;
+    }
+}
+
+// ================== 报警 ==================
+void alarm_control(float dist) {
+    if(dist < 2.0f || dist > 400.0f || dist < 0) {
+        ledRed = 1; ledYellow = 1; ledGreen = 1;
+        buzzer = 0;
+        return;
+    }
+    
+    if(dist > 20.0f) {
+        ledRed = 1; ledYellow = 1; ledGreen = 0;
+        buzzer = 0;
+    } else if(dist > 10.0f) {
+        ledRed = 1; ledYellow = 0; ledGreen = 1;
+        buzzer = 1;
+    } else {
+        ledRed = 0; ledYellow = 1; ledGreen = 1;
+        buzzer = 1;
+    }
+}
+
+// ================== 主程序 ==================
+int main() {
+    echo.rise(&on_echo_rise);
+    echo.fall(&on_echo_fall);
+    
+    trig = 0;
+    buzzer = 0;
+    ledRed = 1; ledYellow = 1; ledGreen = 1;
+    
+    // LCD初始化
+    lcd.init();
+    lcd.clear();
+    lcd.print("System Ready");
+    
+    uint64_t last_temp_time = 0;
+    uint64_t last_display_time = 0;
+    
+    while(true) {
+        uint64_t now_ms = Kernel::get_ms_count();
+        
+        // 每秒读温度
+        if(now_ms - last_temp_time >= 1000) {
+            float new_temp;
+            if(ds_sensor.get_temperature(&new_temp)) {
+                temperature_c = new_temp;
+            }
+            last_temp_time = now_ms;
+        }
+        
+        // 每200ms测距更新
+        if(now_ms - last_display_time >= 200) {
+            if(systemActive) {
+                measure_distance();
+                alarm_control(distance_cm);
+            }
+            
+            // 更新显示
+            char buf[17];
+            lcd.setCursor(0, 0);
+            sprintf(buf, "T:%.1f C    ", temperature_c);
+            lcd.print(buf);
+            
+            lcd.setCursor(0, 1);
+            if(systemActive && distance_cm >= 2.0f && distance_cm <= 400.0f) {
+                sprintf(buf, "D:%.1f cm  ", distance_cm);
+            } else if(!systemActive) {
+                sprintf(buf, "  Paused    ");
+            } else {
+                sprintf(buf, "Out of range");
+            }
+            lcd.print(buf);
+            
+            last_display_time = now_ms;
+        }
+        
+        // 按键检测
+        if(button.read() == 0) {
+            ThisThread::sleep_for(50ms);
+            if(button.read() == 0) {
+                systemActive = !systemActive;
+                lcd.clear();
+                lcd.print(systemActive ? "  Resumed   " : "  Paused    ");
+                ThisThread::sleep_for(1000ms);
+                lcd.clear();
+            }
+        }
+        
+        ThisThread::sleep_for(10ms);
+    }
+}

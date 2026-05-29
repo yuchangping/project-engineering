@@ -1,0 +1,8 @@
+﻿country,iso_code,year,co2_per_capita,gdp_per_capita,population,region,is_country,decade,gdp_group
+China,CHN,2022,8.217776,19238.18,1425179562.0,Asia,True,2020,upper_middle
+France,FRA,2022,4.4555726,39065.71,66277412.0,Europe,True,2020,high
+Germany,DEU,2022,7.942359,46647.793,84086227.0,Europe,True,2020,high
+India,IND,2022,1.9861692,7765.593,1425423209.0,Asia,True,2020,lower_middle
+Japan,JPN,2022,8.237319,38268.79,124997585.0,Asia,True,2020,high
+United Kingdom,GBR,2022,4.563232,38406.53,68179315.0,Europe,True,2020,high
+United States,USA,2022,14.802047,58487.465,341534041.0,North America,True,2020,high

@@ -1,0 +1,31 @@
+﻿country,iso_code,year,co2_per_capita,gdp_per_capita,population,region,is_country,decade,gdp_group
+Qatar,QAT,2022,37.88961,149171.11,2892466.0,Asia,True,2020,high
+Kuwait,KWT,2022,25.242083,71533.516,4589514.0,Asia,True,2020,high
+Trinidad and Tobago,TTO,2022,25.063381,25773.006,1495923.0,North America,True,2020,upper_middle
+Bahrain,BHR,2022,24.66764,38651.6,1533460.0,Asia,True,2020,high
+Saudi Arabia,SAU,2022,20.729954,53516.91,32175351.0,Asia,True,2020,high
+United Arab Emirates,ARE,2022,20.220825,77203.67,10242085.0,Asia,True,2020,high
+Oman,OMN,2022,16.488375,47988.65,4730229.0,Asia,True,2020,high
+United States,USA,2022,14.802047,58487.465,341534041.0,North America,True,2020,high
+Australia,AUS,2022,14.65893,52049.43,26200987.0,Oceania,True,2020,high
+Turkmenistan,TKM,2022,14.11619,17234.555,7230197.0,Asia,True,2020,upper_middle
+Canada,CAN,2022,14.107159,45529.645,38821259.0,North America,True,2020,high
+Kazakhstan,KAZ,2022,13.693581,26491.857,20034612.0,Asia,True,2020,upper_middle
+Mongolia,MNG,2022,11.944179,13442.906,3386015.0,Asia,True,2020,lower_middle
+South Korea,KOR,2022,11.719733,41320.9,51782515.0,Asia,True,2020,high
+Taiwan,TWN,2022,11.698872,53142.984,23420107.0,Asia,True,2020,high
+Russia,RUS,2022,11.508876,25437.107,145579889.0,Europe,True,2020,upper_middle
+Luxembourg,LUX,2022,11.134566,55484.777,653315.0,Europe,True,2020,high
+Iceland,ISL,2022,9.458432,42145.594,380368.0,Europe,True,2020,high
+Czechia,CZE,2022,8.904502,32247.395,10673216.0,Europe,True,2020,high
+Estonia,EST,2022,8.863261,30067.395,1350093.0,Europe,True,2020,high
+Singapore,SGP,2022,8.6610365,80320.086,5649888.0,Asia,True,2020,high
+Iran,IRN,2022,8.569505,18473.066,89524247.0,Asia,True,2020,upper_middle
+Japan,JPN,2022,8.237319,38268.79,124997585.0,Asia,True,2020,high
+China,CHN,2022,8.217776,19238.18,1425179562.0,Asia,True,2020,upper_middle
+Poland,POL,2022,8.20336,32468.402,38385734.0,Europe,True,2020,high
+Libya,LBY,2022,8.163843,12755.204,7223804.0,Africa,True,2020,lower_middle
+Malaysia,MYS,2022,8.124508,26628.707,34695494.0,Asia,True,2020,upper_middle
+Germany,DEU,2022,7.942359,46647.793,84086227.0,Europe,True,2020,high
+Belgium,BEL,2022,7.6375527,41872.395,11641814.0,Europe,True,2020,high
+Norway,NOR,2022,7.4829626,88366.22,5456796.0,Europe,True,2020,high

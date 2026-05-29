@@ -1,0 +1,679 @@
+// Microsoft Visual C++ generated resource script.
+//
+#include "resource.h"
+
+#define APSTUDIO_READONLY_SYMBOLS
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 2 resource.
+//
+#ifndef APSTUDIO_INVOKED
+#include "targetver.h"
+#endif
+#include "afxres.h"
+
+/////////////////////////////////////////////////////////////////////////////
+#undef APSTUDIO_READONLY_SYMBOLS
+
+/////////////////////////////////////////////////////////////////////////////
+// 中文(中华人民共和国) resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_CHS)
+#ifdef _WIN32
+LANGUAGE LANG_CHINESE, SUBLANG_CHINESE_SIMPLIFIED
+#pragma code_page(936)
+#endif //_WIN32
+
+#ifdef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// TEXTINCLUDE
+//
+
+1 TEXTINCLUDE 
+BEGIN
+    "resource.h\0"
+END
+
+2 TEXTINCLUDE 
+BEGIN
+    "#ifndef APSTUDIO_INVOKED\r\n"
+    "#include ""targetver.h""\r\n"
+    "#endif\r\n"
+    "#include ""afxres.h""\r\n"
+    "\0"
+END
+
+3 TEXTINCLUDE 
+BEGIN
+    "#define _AFX_NO_SPLITTER_RESOURCES\r\n"
+    "#define _AFX_NO_OLE_RESOURCES\r\n"
+    "#define _AFX_NO_TRACKER_RESOURCES\r\n"
+    "#define _AFX_NO_PROPERTY_RESOURCES\r\n"
+    "\r\n"
+    "#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_ENU)\r\n"
+    "LANGUAGE 9, 1\r\n"
+    "#pragma code_page(1252)\r\n"
+    "#include ""res\\MFC_For_CUDA.rc2""  // non-Microsoft Visual C++ edited resources\r\n"
+    "#include ""afxres.rc""         // Standard components\r\n"
+    "#endif\r\n"
+    "\0"
+END
+
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog
+//
+
+IDD_CONTROLVIEW DIALOGEX 0, 0, 187, 430
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD
+FONT 9, "MS Shell Dlg", 0, 0, 0x0
+BEGIN
+    CONTROL         "",IDC_ControlTAB,"SysTabControl32",0x0,0,8,187,414
+END
+
+IDD_ControlTabPage1 DIALOGEX 0, 0, 219, 243
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_SYSMENU
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    COMBOBOX        IDC_ClassID,32,4,65,51,CBS_DROPDOWN | CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "取色",IDC_SetColor,19,23,26,14
+    PUSHBUTTON      "重命名",IDC_modifyClassName,106,3,41,14
+    PUSHBUTTON      "添加",IDC_Add,169,3,41,14
+    PUSHBUTTON      "删除",IDC_Delete,169,23,41,14
+    CONTROL         "",IDC_SLIDERB0,"msctls_trackbar32",TBS_BOTH | TBS_NOTICKS | WS_TABSTOP,30,47,137,15
+    CONTROL         "",IDC_SLIDERB1,"msctls_trackbar32",TBS_BOTH | TBS_NOTICKS | WS_TABSTOP,30,67,138,15
+    CONTROL         "",IDC_SLIDERB2,"msctls_trackbar32",TBS_BOTH | TBS_NOTICKS | WS_TABSTOP,30,88,138,15
+    CONTROL         "",IDC_SLIDERB3,"msctls_trackbar32",TBS_BOTH | TBS_NOTICKS | WS_TABSTOP,30,108,137,15
+    CONTROL         "",IDC_SLIDERAlpha,"msctls_trackbar32",TBS_VERT | TBS_BOTH | TBS_NOTICKS | WS_TABSTOP,35,140,20,57
+    CONTROL         "",IDC_SLIDERImportance,"msctls_trackbar32",TBS_VERT | TBS_BOTH | TBS_NOTICKS | WS_DISABLED | WS_TABSTOP,99,140,20,59
+    CONTROL         "",IDC_SLIDERRefraction,"msctls_trackbar32",TBS_VERT | TBS_BOTH | TBS_NOTICKS | WS_DISABLED | WS_TABSTOP,163,141,20,59
+    PUSHBUTTON      "载入",IDC_LoadTransferConfig,60,218,29,14
+    PUSHBUTTON      "保存",IDC_SaveTransferConfig,126,218,28,14
+    CTEXT           "类别",IDC_STATIC,14,6,17,10
+    LTEXT           "b0",IDC_STATIC,15,51,9,8
+    LTEXT           "b1",IDC_STATIC,15,71,9,8
+    LTEXT           "b2",IDC_STATIC,15,91,9,8
+    LTEXT           "b3",IDC_STATIC,15,111,9,8
+    GROUPBOX        "控制点",IDC_STATIC,4,39,207,90
+    EDITTEXT        IDC_EDITb0,165,48,37,14,ES_AUTOHSCROLL | ES_READONLY
+    EDITTEXT        IDC_EDITb1,165,69,37,14,ES_AUTOHSCROLL | ES_READONLY
+    EDITTEXT        IDC_EDITb2,165,89,37,14,ES_AUTOHSCROLL | ES_READONLY
+    EDITTEXT        IDC_EDITb3,165,109,37,14,ES_AUTOHSCROLL | ES_READONLY
+    EDITTEXT        IDC_EDITAlpha,24,199,37,14,ES_AUTOHSCROLL | ES_READONLY
+    EDITTEXT        IDC_EDITImportance,89,200,37,14,ES_AUTOHSCROLL | ES_READONLY
+    EDITTEXT        IDC_EDITRefraction,152,200,37,14,ES_AUTOHSCROLL | ES_READONLY
+    CTEXT           "Alpha",IDC_STATIC,34,131,19,10
+    CTEXT           "Importance",IDC_STATIC,90,131,38,10
+    CTEXT           "Refraction",IDC_STATIC,155,131,34,10
+    CTEXT           "RGB",IDC_STATIC,75,27,14,10
+    EDITTEXT        IDC_EDITColor,50,23,19,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDITColorR,95,25,17,12,ES_AUTOHSCROLL | ES_READONLY
+    CTEXT           "R",IDC_STATIC,101,17,8,8
+    EDITTEXT        IDC_EDITColorG,117,25,17,12,ES_AUTOHSCROLL | ES_READONLY
+    CTEXT           "G",IDC_STATIC,122,17,8,8
+    EDITTEXT        IDC_EDITColorB,139,25,17,12,ES_AUTOHSCROLL | ES_READONLY
+    CTEXT           "B",IDC_STATIC,143,17,8,8
+END
+
+IDD_ControlTabPage2 DIALOGEX 0, 0, 223, 380
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_SYSMENU
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    CONTROL         "真实感绘制",IDC_RadioOfPR,"Button",BS_AUTORADIOBUTTON,5,3,63,18
+    GROUPBOX        "",IDC_STATIC,0,17,213,105
+    GROUPBOX        "",IDC_STATIC,0,126,212,200
+    CONTROL         "非真实感绘制",IDC_RadioOfNPR,"Button",BS_AUTORADIOBUTTON,6,125,63,18
+    CONTROL         "Phong光照",IDC_CheckOfPhongLight,"Button",BS_AUTOCHECKBOX | WS_DISABLED | WS_TABSTOP,11,25,52,10
+    LTEXT           "灯光位置：",IDC_STATIC,23,40,41,8
+    LTEXT           "Phong系数：",IDC_STATIC,23,81,45,8
+    LTEXT           "X",IDC_STATIC,72,40,8,8
+    EDITTEXT        IDC_EditOfPhongPos_X,78,37,20,14,ES_AUTOHSCROLL | ES_READONLY | WS_DISABLED
+    LTEXT           "Y",IDC_STATIC,100,40,8,8
+    EDITTEXT        IDC_EditOfPhongPos_Y,106,37,20,14,ES_AUTOHSCROLL | ES_READONLY | WS_DISABLED
+    LTEXT           "Z",IDC_STATIC,128,40,8,8
+    EDITTEXT        IDC_EditOfPhongPos_Z,134,37,20,14,ES_AUTOHSCROLL | ES_READONLY | WS_DISABLED
+    LTEXT           "Ka",IDC_STATIC,66,58,9,8
+    CONTROL         "",IDC_SliderOfKa,"msctls_trackbar32",TBS_BOTH | TBS_NOTICKS | WS_DISABLED | WS_TABSTOP,100,57,100,12
+    EDITTEXT        IDC_EditOfKa,78,55,20,14,ES_AUTOHSCROLL | ES_READONLY | WS_DISABLED
+    LTEXT           "Kd",IDC_STATIC,66,73,9,8
+    CONTROL         "",IDC_SliderOfKd,"msctls_trackbar32",TBS_BOTH | TBS_NOTICKS | WS_DISABLED | WS_TABSTOP,100,73,100,12
+    EDITTEXT        IDC_EditOfKd,78,70,20,14,ES_AUTOHSCROLL | ES_READONLY | WS_DISABLED
+    LTEXT           "Ks",IDC_STATIC,66,89,8,8
+    CONTROL         "",IDC_SliderOfKs,"msctls_trackbar32",TBS_BOTH | TBS_NOTICKS | WS_DISABLED | WS_TABSTOP,100,89,100,12
+    EDITTEXT        IDC_EditOfKs,78,86,20,14,ES_AUTOHSCROLL | ES_READONLY | WS_DISABLED
+    LTEXT           "N",IDC_STATIC,66,105,8,8
+    CONTROL         "",IDC_SliderOfN,"msctls_trackbar32",TBS_BOTH | TBS_NOTICKS | WS_DISABLED | WS_TABSTOP,100,105,100,12
+    EDITTEXT        IDC_EditOfN,78,102,20,14,ES_AUTOHSCROLL | ES_READONLY | WS_DISABLED
+    CONTROL         "ToneShading",IDC_CheckOfToneShading,"Button",BS_AUTOCHECKBOX | WS_DISABLED | WS_TABSTOP,12,147,54,10
+    CONTROL         "轮廓增强",IDC_CheckOfSilhouetteEnhancement,"Button",BS_AUTOCHECKBOX | WS_DISABLED | WS_TABSTOP,12,225,52,10
+    LTEXT           "虚拟灯：",IDC_STATIC,15,165,41,8
+    LTEXT           "X",IDC_STATIC,80,158,8,8
+    EDITTEXT        IDC_EditOfToneShadingPos_X,86,155,20,14,ES_AUTOHSCROLL | ES_READONLY | WS_DISABLED
+    LTEXT           "Y",IDC_STATIC,108,158,8,8
+    EDITTEXT        IDC_EditOfToneShadingPos_Y,114,155,20,14,ES_AUTOHSCROLL | ES_READONLY | WS_DISABLED
+    LTEXT           "Z",IDC_STATIC,136,158,8,8
+    EDITTEXT        IDC_EditOfToneShadingPos_Z,142,155,20,14,ES_AUTOHSCROLL | ES_READONLY | WS_DISABLED
+    LTEXT           "Kta",IDC_STATIC,67,191,12,8
+    CONTROL         "",IDC_SliderOfKta,"msctls_trackbar32",TBS_BOTH | TBS_NOTICKS | WS_DISABLED | WS_TABSTOP,101,190,100,12
+    EDITTEXT        IDC_EditOfKta,79,188,20,14,ES_AUTOHSCROLL | ES_READONLY | WS_DISABLED
+    LTEXT           "Ktd",IDC_STATIC,67,206,12,8
+    CONTROL         "",IDC_SliderOfKtd,"msctls_trackbar32",TBS_BOTH | TBS_NOTICKS | WS_DISABLED | WS_TABSTOP,101,206,100,12
+    EDITTEXT        IDC_EditOfKtd,79,203,20,14,ES_AUTOHSCROLL | ES_READONLY | WS_DISABLED
+    EDITTEXT        IDC_EditOfNearLightColor,83,171,16,14,ES_AUTOHSCROLL
+    PUSHBUTTON      "暖色",IDC_NearLightColor,100,171,24,14,WS_DISABLED
+    LTEXT           "系数：",IDC_STATIC,21,198,28,8
+    LTEXT           "位置",IDC_STATIC,53,158,17,8
+    LTEXT           "颜色设置",IDC_STATIC,44,174,33,8
+    EDITTEXT        IDC_EditOfFarLightColor,142,171,16,14,ES_AUTOHSCROLL | WS_DISABLED
+    PUSHBUTTON      "冷色",IDC_FarLightColor,159,171,24,14,WS_DISABLED
+    GROUPBOX        "",IDC_STATIC,0,217,211,56
+    LTEXT           "Ksf",IDC_STATIC,4,241,11,8
+    CONTROL         "",IDC_SliderOfKsf,"msctls_trackbar32",TBS_BOTH | TBS_NOTICKS | WS_DISABLED | WS_TABSTOP,34,240,69,12
+    LTEXT           "Ksc",IDC_STATIC,106,239,12,8
+    CONTROL         "",IDC_SliderOfKsc,"msctls_trackbar32",TBS_BOTH | TBS_NOTICKS | WS_DISABLED | WS_TABSTOP,136,239,71,12
+    LTEXT           "Kss",IDC_STATIC,4,257,12,8
+    CONTROL         "",IDC_SliderOfKss,"msctls_trackbar32",TBS_BOTH | TBS_NOTICKS | WS_DISABLED | WS_TABSTOP,34,257,69,12
+    LTEXT           "Kse",IDC_STATIC,105,257,12,8
+    CONTROL         "",IDC_SliderOfKse,"msctls_trackbar32",TBS_BOTH | TBS_NOTICKS | WS_DISABLED | WS_TABSTOP,136,257,70,12
+    CONTROL         "基于深度的边界增强",IDC_CheckOfBoundaryEnhancement,"Button",BS_AUTOCHECKBOX | WS_DISABLED | WS_TABSTOP,11,276,89,10
+    LTEXT           "Kbf",IDC_STATIC,4,293,12,8
+    CONTROL         "",IDC_SliderOfKbf,"msctls_trackbar32",TBS_BOTH | TBS_NOTICKS | WS_DISABLED | WS_TABSTOP,34,292,71,12
+    LTEXT           "Kbc",IDC_STATIC,104,292,12,8
+    CONTROL         "",IDC_SliderOfKbc,"msctls_trackbar32",TBS_BOTH | TBS_NOTICKS | WS_DISABLED | WS_TABSTOP,136,292,71,12
+    LTEXT           "Kbd",IDC_STATIC,3,309,13,8
+    CONTROL         "",IDC_SliderOfKbd,"msctls_trackbar32",TBS_BOTH | TBS_NOTICKS | WS_DISABLED | WS_TABSTOP,34,309,71,12
+    LTEXT           "Kbe",IDC_STATIC,104,309,13,8
+    CONTROL         "",IDC_SliderOfKbe,"msctls_trackbar32",TBS_BOTH | TBS_NOTICKS | WS_DISABLED | WS_TABSTOP,136,309,72,12
+    PUSHBUTTON      "修改",IDC_modifyPhongLight,168,36,30,14,WS_DISABLED
+    PUSHBUTTON      "修改",IDC_modifyNPRVirtualLight,170,154,30,14,WS_DISABLED
+    EDITTEXT        IDC_EditOfKsf,15,239,20,14,ES_AUTOHSCROLL | ES_READONLY | WS_DISABLED
+    EDITTEXT        IDC_EditOfKss,15,254,20,14,ES_AUTOHSCROLL | ES_READONLY | WS_DISABLED
+    EDITTEXT        IDC_EditOfKsc,117,239,20,14,ES_AUTOHSCROLL | ES_READONLY | WS_DISABLED
+    EDITTEXT        IDC_EditOfKbf,15,291,20,14,ES_AUTOHSCROLL | ES_READONLY | WS_DISABLED
+    EDITTEXT        IDC_EditOfKse,117,255,20,14,ES_AUTOHSCROLL | ES_READONLY | WS_DISABLED
+    EDITTEXT        IDC_EditOfKbd,15,306,20,14,ES_AUTOHSCROLL | ES_READONLY | WS_DISABLED
+    EDITTEXT        IDC_EditOfKbc,117,291,20,14,ES_AUTOHSCROLL | ES_READONLY | WS_DISABLED
+    EDITTEXT        IDC_EditOfKbe,117,306,20,14,ES_AUTOHSCROLL | ES_READONLY | WS_DISABLED
+END
+
+IDD_FUNCVIEWS DIALOGEX 0, 0, 369, 92
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD
+FONT 9, "MS Shell Dlg", 0, 0, 0x0
+BEGIN
+END
+
+IDD_ControlTabPage3 DIALOGEX 0, 0, 216, 332
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_SYSMENU
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    CONTROL         "Plane",IDC_RADIO0,"Button",BS_AUTORADIOBUTTON | WS_GROUP | WS_TABSTOP,6,36,33,10
+    CONTROL         "Superquadric",IDC_RADIO1,"Button",BS_AUTORADIOBUTTON | WS_TABSTOP,6,142,58,10
+    CONTROL         "滤镜",IDC_RADIO2,"Button",BS_AUTORADIOBUTTON | WS_TABSTOP,8,248,32,10
+    CONTROL         "只保留切平面",IDC_RADIO00,"Button",BS_AUTORADIOBUTTON | WS_DISABLED | WS_GROUP | WS_TABSTOP,33,47,64,10
+    CONTROL         "切割平面一侧",IDC_RADIO01,"Button",BS_AUTORADIOBUTTON | WS_DISABLED | WS_TABSTOP,33,59,64,10
+    CONTROL         "完全切除",IDC_RADIO010,"Button",BS_AUTORADIOBUTTON | WS_DISABLED | WS_GROUP | WS_TABSTOP,56,71,48,10
+    CONTROL         "关联切除",IDC_RADIO011,"Button",BS_AUTORADIOBUTTON | WS_DISABLED | WS_TABSTOP,56,82,48,10
+    CONTROL         "",IDC_testParams1,"msctls_trackbar32",TBS_BOTH | TBS_NOTICKS | WS_DISABLED | WS_TABSTOP,116,95,91,12
+    CONTROL         "",IDC_testParams2,"msctls_trackbar32",TBS_BOTH | TBS_NOTICKS | WS_DISABLED | WS_TABSTOP,116,113,92,12
+    CONTROL         "",IDC_testParams3,"msctls_trackbar32",TBS_BOTH | TBS_NOTICKS | WS_DISABLED | WS_TABSTOP,116,131,92,11
+    CONTROL         "球",IDC_RADIO100,"Button",BS_AUTORADIOBUTTON | WS_DISABLED | WS_GROUP | WS_TABSTOP,71,158,24,10
+    CONTROL         "立方体",IDC_RADIO101,"Button",BS_AUTORADIOBUTTON | WS_DISABLED | WS_TABSTOP,106,158,40,10
+    CONTROL         "圆柱体",IDC_RADIO102,"Button",BS_AUTORADIOBUTTON | WS_DISABLED | WS_TABSTOP,152,159,40,10
+    CONTROL         "体切割",IDC_RADIO11,"Button",BS_AUTORADIOBUTTON | WS_DISABLED | WS_GROUP,33,180,40,10
+    CONTROL         "体探测",IDC_RADIO12,"Button",BS_AUTORADIOBUTTON | WS_DISABLED,33,197,40,10
+    COMBOBOX        IDC_filterTrancFunc2,45,212,50,48,CBS_DROPDOWN | CBS_SORT | WS_DISABLED | WS_VSCROLL | WS_TABSTOP
+    CONTROL         "",IDC_filterClassRatio2,"msctls_trackbar32",TBS_BOTH | TBS_NOTICKS | WS_DISABLED | WS_TABSTOP,100,211,105,15
+    COMBOBOX        IDC_filterTrancFunc,59,261,53,48,CBS_DROPDOWN | CBS_SORT | WS_DISABLED | WS_VSCROLL | WS_TABSTOP
+    CONTROL         "",IDC_filterClassRatio,"msctls_trackbar32",TBS_BOTH | TBS_NOTICKS | NOT WS_VISIBLE | WS_DISABLED | WS_TABSTOP,105,259,98,15
+    PUSHBUTTON      "隐藏交互工具",IDC_ShowTool,23,290,60,18
+    PUSHBUTTON      "切换回鼠标键盘设备",IDC_BUTTON2,19,5,81,17,WS_DISABLED
+    PUSHBUTTON      "切换到PHONTM设备",IDC_BUTTON1,119,5,81,17,WS_DISABLED
+    GROUPBOX        "剖切工具",IDC_STATIC,2,25,208,208
+    GROUPBOX        "其它工具",IDC_STATIC,2,234,208,52
+    LTEXT           "补偿因子",IDC_STATIC,60,96,33,8
+    LTEXT           "Kse",IDC_STATIC,73,114,12,8
+    EDITTEXT        IDC_EDITFortestParam1,91,93,22,14,ES_AUTOHSCROLL | ES_READONLY
+    EDITTEXT        IDC_EDITFortestParam2,91,111,22,14,ES_AUTOHSCROLL | ES_READONLY
+    LTEXT           "幅度",IDC_STATIC,73,132,17,8
+    EDITTEXT        IDC_EDITFortestParam3,91,129,23,14,ES_AUTOHSCROLL | ES_READONLY
+    LTEXT           "形状：",IDC_STATIC,36,159,25,8
+    PUSHBUTTON      "清空操作",IDC_Clear,126,290,60,18
+    LTEXT           "分类选择：",IDC_STATIC,18,263,41,8
+END
+
+IDD_ControlTabPage0 DIALOGEX 0, 0, 223, 299
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_SYSMENU
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    LTEXT           "亮度：",IDC_STATIC,16,46,25,8
+    EDITTEXT        IDC_EditOfBrightness,45,44,21,14,ES_AUTOHSCROLL
+    CONTROL         "",IDC_SliderOfBrightness,"msctls_trackbar32",TBS_BOTH | TBS_NOTICKS | WS_TABSTOP,71,44,127,15
+    LTEXT           "密度：",IDC_STATIC,16,65,25,8
+    EDITTEXT        IDC_EditOfDensity,45,63,21,14,ES_AUTOHSCROLL
+    CONTROL         "",IDC_SliderOfDensity,"msctls_trackbar32",TBS_BOTH | TBS_NOTICKS | WS_TABSTOP,71,63,127,15
+    CTEXT           "颜色累加模式：",IDC_accuColor,7,86,64,13
+    PUSHBUTTON      "显示物体坐标系",IDC_ShowCoordinate,11,25,62,15
+    CONTROL         "立体显示（红蓝）",IDC_3DOr2D,"Button",BS_AUTOCHECKBOX | BS_PUSHLIKE | WS_TABSTOP,11,170,76,15
+    PUSHBUTTON      "-",IDC_EyeSpaceMinus,164,171,16,14
+    LTEXT           "视差：",IDC_STATIC,110,174,25,8
+    PUSHBUTTON      "+",IDC_EyeSpacePlus,183,171,16,14
+    EDITTEXT        IDC_EditOfEyeSpace,133,172,26,14,ES_AUTOHSCROLL | ES_READONLY
+    CONTROL         "关联颜色",IDC_associatedColor,"Button",BS_AUTORADIOBUTTON,157,86,48,10
+    CONTROL         "非关联颜色",IDC_nonAssociatedColor,"Button",BS_AUTORADIOBUTTON,87,86,56,10
+    CTEXT           "梯度纹理：",IDC_accuColor2,7,105,64,13
+    CONTROL         "实时计算",IDC_realtimeGra,"Button",BS_AUTORADIOBUTTON,87,105,48,10
+    CTEXT           "梯度计算：",IDC_graAccuMode,7,124,64,13
+    CONTROL         "26邻域法",IDC_gra26Neighbour,"Button",BS_AUTORADIOBUTTON,157,124,48,10
+    CONTROL         "中心差分法",IDC_graCenDiffer,"Button",BS_AUTORADIOBUTTON,87,124,56,10
+    CTEXT           "绘制质量：",IDC_graAccuMode2,7,144,64,13
+    CONTROL         "预积分",IDC_preIntegrate,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,87,144,40,10
+    PUSHBUTTON      "设置背景颜色",IDC_backgroundcolor,11,6,62,15
+END
+
+IDD_DialogForModifyClassName DIALOGEX 0, 0, 179, 99
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "修改分类名称"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    EDITTEXT        IDC_modifyClassName,83,27,71,14,ES_AUTOHSCROLL
+    DEFPUSHBUTTON   "确定",IDOK,38,67,50,14
+    PUSHBUTTON      "取消",IDCANCEL,92,67,50,14
+    LTEXT           "修改分类的名称：",IDC_STATIC,13,29,65,8
+END
+
+IDD_DialogForEnterClassName DIALOGEX 0, 0, 179, 99
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "输入新建分类名称"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    EDITTEXT        IDC_enterNewClassName,83,26,71,14,ES_AUTOHSCROLL
+    DEFPUSHBUTTON   "确定",IDOK,38,67,50,14
+    PUSHBUTTON      "取消",IDCANCEL,92,67,50,14
+    LTEXT           "新建分类的名称：",IDC_STATIC,13,29,65,8
+END
+
+IDD_DialogForModifyLightPosition DIALOGEX 0, 0, 179, 99
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "灯光位置修改"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    EDITTEXT        IDC_enterPos_X,84,14,39,13,ES_AUTOHSCROLL
+    EDITTEXT        IDC_enterPos_Y,84,31,39,13,ES_AUTOHSCROLL
+    EDITTEXT        IDC_enterPos_Z,84,48,39,13,ES_AUTOHSCROLL
+    DEFPUSHBUTTON   "确定",IDOK,38,70,50,14
+    PUSHBUTTON      "取消",IDCANCEL,92,70,50,14
+    LTEXT           "X:",IDC_STATIC,69,18,8,8
+    LTEXT           "Y:",IDC_STATIC,69,34,8,8
+    LTEXT           "Z:",IDC_STATIC,69,50,8,8
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// DESIGNINFO
+//
+
+#ifdef APSTUDIO_INVOKED
+GUIDELINES DESIGNINFO 
+BEGIN
+    IDD_CONTROLVIEW, DIALOG
+    BEGIN
+        BOTTOMMARGIN, 416
+    END
+
+    IDD_ControlTabPage2, DIALOG
+    BEGIN
+        BOTTOMMARGIN, 326
+    END
+END
+#endif    // APSTUDIO_INVOKED
+
+#endif    // 中文(中华人民共和国) resources
+/////////////////////////////////////////////////////////////////////////////
+
+
+/////////////////////////////////////////////////////////////////////////////
+// 英语(美国) resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_ENU)
+#ifdef _WIN32
+LANGUAGE LANG_ENGLISH, SUBLANG_ENGLISH_US
+#pragma code_page(1252)
+#endif //_WIN32
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog
+//
+
+IDD_ABOUTBOX DIALOGEX 0, 0, 170, 62
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "About MFC_For_CUDA"
+FONT 8, "MS Shell Dlg", 0, 0, 0x1
+BEGIN
+    ICON            IDR_MAINFRAME,IDC_STATIC,14,14,21,20
+    LTEXT           "MFC_For_CUDA, Version 1.0",IDC_STATIC,42,14,114,8,SS_NOPREFIX
+    LTEXT           "Copyright (C) 2011",IDC_STATIC,42,26,114,8
+    DEFPUSHBUTTON   "OK",IDOK,113,41,50,14,WS_GROUP
+END
+
+IDD_MFC_FOR_CUDA DIALOGEX 0, 0, 320, 200
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD
+FONT 8, "MS Shell Dlg", 0, 0, 0x1
+BEGIN
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// DESIGNINFO
+//
+
+#ifdef APSTUDIO_INVOKED
+GUIDELINES DESIGNINFO 
+BEGIN
+    IDD_ABOUTBOX, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 163
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 55
+    END
+
+    IDD_MFC_FOR_CUDA, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 313
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 193
+    END
+END
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Icon
+//
+
+// Icon with lowest ID value placed first to ensure application icon
+// remains consistent on all systems.
+IDR_MAINFRAME           ICON                    "res\\MFC_For_CUDA.ico"
+IDR_MFC_For_CUDATYPE    ICON                    "res\\MFC_For_CUDADoc.ico"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Bitmap
+//
+
+IDR_MAINFRAME           BITMAP                  "res\\Toolbar.bmp"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Toolbar
+//
+
+IDR_MAINFRAME TOOLBAR  16, 15
+BEGIN
+    BUTTON      ID_FILE_OPEN
+    BUTTON      ID_FILE_SAVE
+    SEPARATOR
+    BUTTON      ID_EDIT_CUT
+    BUTTON      ID_EDIT_COPY
+    BUTTON      ID_EDIT_PASTE
+    SEPARATOR
+    BUTTON      ID_FILE_PRINT
+    BUTTON      ID_APP_ABOUT
+    BUTTON      ID_BUTTON32775
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Menu
+//
+
+IDR_MAINFRAME MENU 
+BEGIN
+    POPUP "&File"
+    BEGIN
+        MENUITEM "&Open...\tCtrl+O",            ID_FILE_OPEN
+        MENUITEM "&New\tCtrl+R",                ID_RENDER
+        MENUITEM "&Save\tCtrl+S",               ID_FILE_SAVE
+        MENUITEM "Save &As...",                 ID_FILE_SAVE_AS
+        MENUITEM SEPARATOR
+        MENUITEM "Recent File",                 ID_FILE_MRU_FILE1, GRAYED
+        MENUITEM SEPARATOR
+        MENUITEM "E&xit",                       ID_APP_EXIT
+    END
+    POPUP "&Edit"
+    BEGIN
+        MENUITEM "&Undo\tCtrl+Z",               ID_EDIT_UNDO
+        MENUITEM SEPARATOR
+        MENUITEM "Cu&t\tCtrl+X",                ID_EDIT_CUT
+        MENUITEM "&Copy\tCtrl+C",               ID_EDIT_COPY
+        MENUITEM "&Paste\tCtrl+V",              ID_EDIT_PASTE
+    END
+    POPUP "&View"
+    BEGIN
+        MENUITEM "&Toolbar",                    ID_VIEW_TOOLBAR
+        MENUITEM "&Status Bar",                 ID_VIEW_STATUS_BAR
+    END
+    POPUP "&Help"
+    BEGIN
+        MENUITEM "&About MFC_For_CUDA...",      ID_APP_ABOUT
+    END
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Accelerator
+//
+
+IDR_MAINFRAME ACCELERATORS 
+BEGIN
+    "R",            ID_RENDER,              VIRTKEY, CONTROL
+    "O",            ID_FILE_OPEN,           VIRTKEY, CONTROL
+    "S",            ID_FILE_SAVE,           VIRTKEY, CONTROL
+    "Z",            ID_EDIT_UNDO,           VIRTKEY, CONTROL
+    "X",            ID_EDIT_CUT,            VIRTKEY, CONTROL
+    "C",            ID_EDIT_COPY,           VIRTKEY, CONTROL
+    "V",            ID_EDIT_PASTE,          VIRTKEY, CONTROL
+    VK_BACK,        ID_EDIT_UNDO,           VIRTKEY, ALT
+    VK_DELETE,      ID_EDIT_CUT,            VIRTKEY, SHIFT
+    VK_INSERT,      ID_EDIT_COPY,           VIRTKEY, CONTROL
+    VK_INSERT,      ID_EDIT_PASTE,          VIRTKEY, SHIFT
+    VK_F6,          ID_NEXT_PANE,           VIRTKEY 
+    VK_F6,          ID_PREV_PANE,           VIRTKEY, SHIFT
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Version
+//
+
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION 1,0,0,1
+ PRODUCTVERSION 1,0,0,1
+ FILEFLAGSMASK 0x3fL
+#ifdef _DEBUG
+ FILEFLAGS 0x1L
+#else
+ FILEFLAGS 0x0L
+#endif
+ FILEOS 0x4L
+ FILETYPE 0x1L
+ FILESUBTYPE 0x0L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904e4"
+        BEGIN
+            VALUE "CompanyName", "TODO: <Company name>"
+            VALUE "FileDescription", "TODO: <File description>"
+            VALUE "FileVersion", "1.0.0.1"
+            VALUE "InternalName", "MFC_For_CUDA.exe"
+            VALUE "LegalCopyright", "TODO: (c) <Company name>.  All rights reserved."
+            VALUE "OriginalFilename", "MFC_For_CUDA.exe"
+            VALUE "ProductName", "TODO: <Product name>"
+            VALUE "ProductVersion", "1.0.0.1"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x409, 1252
+    END
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// String Table
+//
+
+STRINGTABLE 
+BEGIN
+    IDP_OLE_INIT_FAILED     "OLE initialization failed.  Make sure that the OLE libraries are the correct version."
+END
+
+STRINGTABLE 
+BEGIN
+    IDR_MAINFRAME           "MFC_For_CUDA\n\nMFC_For_CUDA\n\n\nMFCForCUDA.Document\nMFC_For_CUDA.Document"
+END
+
+STRINGTABLE 
+BEGIN
+    AFX_IDS_APP_TITLE       "MFC_For_CUDA"
+    AFX_IDS_IDLEMESSAGE     "Ready"
+END
+
+STRINGTABLE 
+BEGIN
+    ID_INDICATOR_EXT        "EXT"
+    ID_INDICATOR_CAPS       "CAP"
+    ID_INDICATOR_NUM        "NUM"
+    ID_INDICATOR_SCRL       "SCRL"
+    ID_INDICATOR_OVR        "OVR"
+    ID_INDICATOR_REC        "REC"
+END
+
+STRINGTABLE 
+BEGIN
+    ID_RENDER               "Rendering\nRender"
+    ID_STOPRENDER           "Stop Rendering\nStopRender"
+END
+
+STRINGTABLE 
+BEGIN
+    ID_FILE_OPEN            "Open an existing document\nOpen"
+    ID_FILE_CLOSE           "Close the active document\nClose"
+    ID_FILE_SAVE            "Save the active document\nSave"
+    ID_FILE_SAVE_AS         "Save the active document with a new name\nSave As"
+END
+
+STRINGTABLE 
+BEGIN
+    ID_APP_ABOUT            "Display program information, version number and copyright\nAbout"
+    ID_APP_EXIT             "Quit the application; prompts to save documents\nExit"
+END
+
+STRINGTABLE 
+BEGIN
+    ID_FILE_MRU_FILE1       "Open this document"
+    ID_FILE_MRU_FILE2       "Open this document"
+    ID_FILE_MRU_FILE3       "Open this document"
+    ID_FILE_MRU_FILE4       "Open this document"
+    ID_FILE_MRU_FILE5       "Open this document"
+    ID_FILE_MRU_FILE6       "Open this document"
+    ID_FILE_MRU_FILE7       "Open this document"
+    ID_FILE_MRU_FILE8       "Open this document"
+    ID_FILE_MRU_FILE9       "Open this document"
+    ID_FILE_MRU_FILE10      "Open this document"
+    ID_FILE_MRU_FILE11      "Open this document"
+    ID_FILE_MRU_FILE12      "Open this document"
+    ID_FILE_MRU_FILE13      "Open this document"
+    ID_FILE_MRU_FILE14      "Open this document"
+    ID_FILE_MRU_FILE15      "Open this document"
+    ID_FILE_MRU_FILE16      "Open this document"
+END
+
+STRINGTABLE 
+BEGIN
+    ID_NEXT_PANE            "Switch to the next window pane\nNext Pane"
+    ID_PREV_PANE            "Switch back to the previous window pane\nPrevious Pane"
+END
+
+STRINGTABLE 
+BEGIN
+    ID_WINDOW_SPLIT         "Split the active window into panes\nSplit"
+END
+
+STRINGTABLE 
+BEGIN
+    ID_EDIT_CLEAR           "Erase the selection\nErase"
+    ID_EDIT_CLEAR_ALL       "Erase everything\nErase All"
+    ID_EDIT_COPY            "Copy the selection and put it on the Clipboard\nCopy"
+    ID_EDIT_CUT             "Cut the selection and put it on the Clipboard\nCut"
+    ID_EDIT_FIND            "Find the specified text\nFind"
+    ID_EDIT_PASTE           "Insert Clipboard contents\nPaste"
+    ID_EDIT_REPEAT          "Repeat the last action\nRepeat"
+    ID_EDIT_REPLACE         "Replace specific text with different text\nReplace"
+    ID_EDIT_SELECT_ALL      "Select the entire document\nSelect All"
+    ID_EDIT_UNDO            "Undo the last action\nUndo"
+    ID_EDIT_REDO            "Redo the previously undone action\nRedo"
+END
+
+STRINGTABLE 
+BEGIN
+    ID_VIEW_TOOLBAR         "Show or hide the toolbar\nToggle ToolBar"
+    ID_VIEW_STATUS_BAR      "Show or hide the status bar\nToggle StatusBar"
+END
+
+STRINGTABLE 
+BEGIN
+    AFX_IDS_SCSIZE          "Change the window size"
+    AFX_IDS_SCMOVE          "Change the window position"
+    AFX_IDS_SCMINIMIZE      "Reduce the window to an icon"
+    AFX_IDS_SCMAXIMIZE      "Enlarge the window to full size"
+    AFX_IDS_SCNEXTWINDOW    "Switch to the next document window"
+    AFX_IDS_SCPREVWINDOW    "Switch to the previous document window"
+    AFX_IDS_SCCLOSE         "Close the active window and prompts to save the documents"
+END
+
+STRINGTABLE 
+BEGIN
+    AFX_IDS_SCRESTORE       "Restore the window to normal size"
+    AFX_IDS_SCTASKLIST      "Activate Task List"
+END
+
+#endif    // 英语(美国) resources
+/////////////////////////////////////////////////////////////////////////////
+
+
+
+#ifndef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 3 resource.
+//
+#define _AFX_NO_SPLITTER_RESOURCES
+#define _AFX_NO_OLE_RESOURCES
+#define _AFX_NO_TRACKER_RESOURCES
+#define _AFX_NO_PROPERTY_RESOURCES
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_ENU)
+LANGUAGE 9, 1
+#pragma code_page(1252)
+#include "res\MFC_For_CUDA.rc2"  // non-Microsoft Visual C++ edited resources
+#include "afxres.rc"         // Standard components
+#endif
+
+/////////////////////////////////////////////////////////////////////////////
+#endif    // not APSTUDIO_INVOKED
+
