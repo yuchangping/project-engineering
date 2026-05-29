@@ -1,0 +1,77 @@
+[
+  {
+    "path": "assets/split/backgrounds/poster_background.png",
+    "width": 2560,
+    "height": 1440
+  },
+  {
+    "path": "assets/split/data_callouts/healthcare_data_growth.png",
+    "width": 2560,
+    "height": 1440
+  },
+  {
+    "path": "assets/split/shapes/applications_frame.png",
+    "width": 2560,
+    "height": 1440
+  },
+  {
+    "path": "assets/split/shapes/application_panel_1_diagnosis.png",
+    "width": 2560,
+    "height": 1440
+  },
+  {
+    "path": "assets/split/shapes/application_panel_2_risk_prediction.png",
+    "width": 2560,
+    "height": 1440
+  },
+  {
+    "path": "assets/split/shapes/application_panel_3_operation_support.png",
+    "width": 2560,
+    "height": 1440
+  },
+  {
+    "path": "assets/split/shapes/card_research_background.png",
+    "width": 2560,
+    "height": 1440
+  },
+  {
+    "path": "assets/split/shapes/card_trust_challenges.png",
+    "width": 2560,
+    "height": 1440
+  },
+  {
+    "path": "assets/split/shapes/card_why_ml.png",
+    "width": 2560,
+    "height": 1440
+  },
+  {
+    "path": "assets/split/shapes/conclusion_references_band.png",
+    "width": 2560,
+    "height": 1440
+  },
+  {
+    "path": "assets/split/shapes/header_band.png",
+    "width": 2560,
+    "height": 1440
+  },
+  {
+    "path": "assets/split/symbols/challenge_1_uncertainty.png",
+    "width": 2560,
+    "height": 1440
+  },
+  {
+    "path": "assets/split/symbols/challenge_2_fairness.png",
+    "width": 2560,
+    "height": 1440
+  },
+  {
+    "path": "assets/split/symbols/challenge_3_security.png",
+    "width": 2560,
+    "height": 1440
+  },
+  {
+    "path": "assets/split/symbols/challenge_4_accountability.png",
+    "width": 2560,
+    "height": 1440
+  }
+]

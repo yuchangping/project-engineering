@@ -1,0 +1,66 @@
+[
+  {
+    "file": "D:\\辅导\\35_林家宇_praftPPT修改指导\\poster final.pptx",
+    "exists": true,
+    "bytes": 463804,
+    "slides": 1,
+    "width_in": 13.33,
+    "height_in": 7.5,
+    "zip_test": null,
+    "ok": true
+  },
+  {
+    "file": "D:\\辅导\\35_林家宇_praftPPT修改指导\\poster final editable.pptx",
+    "exists": true,
+    "bytes": 1323304,
+    "slides": 1,
+    "width_in": 13.33,
+    "height_in": 7.5,
+    "zip_test": null,
+    "ok": true
+  },
+  {
+    "file": "D:\\辅导\\35_林家宇_praftPPT修改指导\\poster final.pdf",
+    "exists": true,
+    "bytes": 339283,
+    "pdf_header": "%PDF-",
+    "ok": true
+  },
+  {
+    "file": "D:\\辅导\\35_林家宇_praftPPT修改指导\\poster final.png",
+    "exists": true,
+    "bytes": 444726,
+    "size": [
+      2560,
+      1440
+    ],
+    "ok": true
+  },
+  {
+    "file": "D:\\辅导\\35_林家宇_praftPPT修改指导\\poster final.jpg",
+    "exists": true,
+    "bytes": 596077,
+    "size": [
+      2560,
+      1440
+    ],
+    "ok": true
+  },
+  {
+    "file": "D:\\辅导\\35_林家宇_praftPPT修改指导\\speaker_notes.md",
+    "exists": true,
+    "bytes": 750,
+    "chars": 734,
+    "ok": true
+  },
+  {
+    "file": "D:\\辅导\\35_林家宇_praftPPT修改指导\\poster draft.pptx",
+    "exists": true,
+    "bytes": 2387479,
+    "slides": 5,
+    "width_in": 13.33,
+    "height_in": 7.5,
+    "zip_test": null,
+    "ok": true
+  }
+]

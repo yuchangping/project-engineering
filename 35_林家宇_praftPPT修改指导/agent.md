@@ -25,6 +25,8 @@ This workspace is for revising an academic poster PowerPoint about machine learn
 - Useful inspection tools: PowerShell, Python, ZIP/XML parsing, Pillow for image metadata.
 - Use bundled workspace runtimes when available.
 - Prefer reproducible scripts for repeated extraction, validation, export, or asset checks.
+- GPT Image 2 generation should use the project prompt files under `gptimage2_poster_task/prompts/` when available.
+- Do not expose API keys, tokens, or provider base URLs in chat, manifests, screenshots, or reports.
 
 ## Content Principles
 
@@ -49,6 +51,10 @@ This workspace is for revising an academic poster PowerPoint about machine learn
 - Use clear version names such as `poster revised.pptx`, `poster final.pptx`, `poster final.pdf`, and `poster final.png`.
 - Use Markdown files for project guidance and checklists.
 - Avoid names that make final, draft, and export files hard to distinguish.
+- Keep generated image-task assets under `gptimage2_poster_task/`.
+- Store extracted original PPT media under `assets/original_ppt_media/`.
+- Store selected source figures under `assets/selected_figures/`.
+- Store decomposed poster elements under `assets/split/`.
 
 ## Editing Rules
 
@@ -57,6 +63,8 @@ This workspace is for revising an academic poster PowerPoint about machine learn
 - Keep any new scripts small, readable, and task-specific.
 - If adding scripts, prefer explicit input/output paths and avoid hidden side effects.
 - Do not add unrelated tooling, package managers, or frameworks to this workspace.
+- When GPT Image 2 output is unavailable, clearly label any locally generated visual as a preview or fallback, not as a GPT Image 2 result.
+- If a provider returns `model_not_found` for image models, record the backend issue and stop formal GPT Image 2 generation until a valid image-capable channel is provided.
 
 ## Testing And Validation
 
@@ -65,6 +73,9 @@ This workspace is for revising an academic poster PowerPoint about machine learn
 - Export to PDF or image to confirm the final visual state.
 - Review readability at full size and reduced zoom.
 - Check that all major claims, figures, and images have traceable sources.
+- Validate generated poster images are 16:9 and preferably `2560x1440`.
+- Validate image-only PPTX and layered-asset PPTX can be opened by `python-pptx` or PowerPoint.
+- If PowerPoint or LibreOffice is unavailable from the command line, state that PDF export was not automated.
 
 ## Known Pitfalls
 
@@ -73,6 +84,8 @@ This workspace is for revising an academic poster PowerPoint about machine learn
 - References can consume too much space if they are not compressed.
 - Images inside PPTX may be cropped or stretched if reused without checking aspect ratio.
 - A visually attractive poster can still fail if the argument structure is unclear.
+- Some OpenAI-compatible providers expose only text models through `/models`; this is insufficient for GPT Image 2 slide generation.
+- Some chat endpoints may return text such as SVG suggestions rather than actual image payloads.
 
 ## Commands
 
@@ -80,6 +93,8 @@ This workspace is for revising an academic poster PowerPoint about machine learn
 - Fast file listing when available: `rg --files -uu`
 - Read text files: `Get-Content -Raw -Encoding UTF8 -LiteralPath <path>`
 - Inspect PPTX package entries with ZIP/XML tools before assuming slide contents.
+- Validate Python PPTX support: `python -c "from pptx import Presentation; print('ok')"`
+- Inspect generated image dimensions with Pillow before using the image in PPT.
 
 ## Do Not Include Here
 

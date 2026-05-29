@@ -1,0 +1,50 @@
+{
+  "status": "blocked_for_formal_gptimage2_generation_but_local_preview_completed",
+  "date": "2026-05-29",
+  "image_backend_tests": [
+    {
+      "model": "gpt-image-2",
+      "endpoint": "/images/generations",
+      "result": "503 model_not_found"
+    },
+    {
+      "model": "gpt-5.4-image-2",
+      "endpoint": "/images/generations",
+      "result": "503 model_not_found"
+    },
+    {
+      "model": "openai/gpt-5.4-image-2",
+      "endpoint": "/images/generations",
+      "result": "503 model_not_found"
+    },
+    {
+      "model": "gpt-image-1",
+      "endpoint": "/images/generations",
+      "result": "503 model_not_found"
+    },
+    {
+      "model": "gpt-5.4",
+      "endpoint": "/images/generations",
+      "result": "400 images endpoint requires an image model"
+    },
+    {
+      "model": "gpt-5.4",
+      "endpoint": "/chat/completions",
+      "result": "text-only response; no image payload"
+    }
+  ],
+  "available_models_seen": [
+    "gpt-5.4",
+    "gpt-5.4-mini"
+  ],
+  "completed_outputs": [
+    "poster_local_preview.png",
+    "poster_image_only_local_preview.pptx",
+    "poster_layered_assets_preview.pptx",
+    "gptimage2_poster_task/prompts/slide01_gptimage2_prompt.txt",
+    "gptimage2_poster_task/plans/ppt_plan.json",
+    "gptimage2_poster_task/assets/split/"
+  ],
+  "validation": "PNG dimensions and PPTX open checks passed. PDF export not run because no soffice/powerpnt command was available.",
+  "next_action": "Provide a backend/base_url with an actual GPT Image 2 image model channel, then rerun the prompt against /images/generations or a standard image-capable OpenRouter-compatible chat response with message.images."
+}

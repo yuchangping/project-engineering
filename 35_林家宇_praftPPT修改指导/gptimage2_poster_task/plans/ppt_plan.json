@@ -1,0 +1,44 @@
+{
+  "project": "Machine Learning in Healthcare academic poster redesign",
+  "target_slide_count": 1,
+  "canvas": "2560x1440, 16:9 widescreen PPT page",
+  "backend": "gpt-image-2 via OpenAI-compatible base_url from apikey.txt",
+  "ocr_backend": "environment preset or fallback unavailable noted",
+  "slides": [
+    {
+      "slide_id": "slide01",
+      "role": "final one-page academic poster",
+      "title": "Machine Learning in Healthcare: Benefits, Risks and Trust",
+      "subtitle": "Developing reliable models for diagnosis, prediction and clinical operations",
+      "core_message": "Machine learning can help healthcare teams interpret fast-growing medical data, but real deployment requires trustworthy models that are safe, fair, secure and accountable.",
+      "layout_regions": [
+        {
+          "region": "top_bar",
+          "content": "Title, subtitle, author Lin Jiayu, ESS 102 Poster Presentation, ID 24722015"
+        },
+        {
+          "region": "left_column",
+          "content": "Research background and why ML is useful in healthcare"
+        },
+        {
+          "region": "center_grid",
+          "content": "Applications: diagnosis, risk prediction, operation support, with selected visual evidence"
+        },
+        {
+          "region": "right_column",
+          "content": "Critical challenges: uncertainty, unfairness, security, accountability"
+        },
+        {
+          "region": "bottom_bar",
+          "content": "Conclusion/future work and compact references"
+        }
+      ],
+      "asset_binding": [
+        "assets/selected_figures/image3.jpeg",
+        "assets/selected_figures/image4.jpeg",
+        "assets/selected_figures/image5.png"
+      ],
+      "speaker_notes_zh": "????????????????????????????????????????????????????????????????????????????????"
+    }
+  ]
+}

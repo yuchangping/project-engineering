@@ -1,0 +1,161 @@
+{
+  "task": "gptimage2_poster_task",
+  "source_ppt": "D:\\辅导\\35_林家宇_praftPPT修改指导\\poster draft.pptx",
+  "assets": [
+    {
+      "path": "assets/original_ppt_media/image1.jpeg",
+      "bytes": 555707,
+      "sha256": "15fad5ff5a96ed7d",
+      "width": 2048,
+      "height": 1152,
+      "mode": "RGB"
+    },
+    {
+      "path": "assets/original_ppt_media/image2.jpg",
+      "bytes": 52916,
+      "sha256": "24e1bfd2c57fcfbc",
+      "width": 709,
+      "height": 128,
+      "mode": "RGB"
+    },
+    {
+      "path": "assets/original_ppt_media/image3.jpeg",
+      "bytes": 490485,
+      "sha256": "35c449c36650781b",
+      "width": 2048,
+      "height": 1152,
+      "mode": "RGB"
+    },
+    {
+      "path": "assets/original_ppt_media/image4.jpeg",
+      "bytes": 54165,
+      "sha256": "c4807e3d57c3f3f3",
+      "width": 371,
+      "height": 479,
+      "mode": "RGB"
+    },
+    {
+      "path": "assets/original_ppt_media/image5.png",
+      "bytes": 690711,
+      "sha256": "7248279f207b13be",
+      "width": 1478,
+      "height": 982,
+      "mode": "RGB"
+    },
+    {
+      "path": "assets/original_ppt_media/image6.jpeg",
+      "bytes": 483255,
+      "sha256": "76ba87702328d7c9",
+      "width": 2048,
+      "height": 1152,
+      "mode": "RGB"
+    }
+  ],
+  "slides": [
+    {
+      "slide": "slide1",
+      "text_runs": [
+        "Machine Learning in Healthcare: Benefits, Risks and Trust",
+        "Developing reliable models",
+        "ESS 102",
+        "Poster",
+        "Presentation",
+        "Name: Lin",
+        "Jiayu",
+        "ID:",
+        "24722015",
+        "Date: 2026-05-13"
+      ],
+      "picture_count": 1
+    },
+    {
+      "slide": "slide2",
+      "text_runs": [
+        "Developing reliable models",
+        "▍",
+        "Research background",
+        "Background：",
+        "growing medical data",
+        "Manually process everything efficiently",
+        "ML models:",
+        "analyzing large volumes of medical data",
+        "Consistent decision-making across time",
+        "▍ Examples in diagnosis & Prediction & Operation support",
+        "Epilepsy detection",
+        "Risk prediction",
+        "Cardiovascular disease risk",
+        "Estimating future risk and support ea",
+        "rly screening",
+        "Consistent optimization in healthcare operation",
+        "Combining images, lab results, symptoms may improve diagnosis",
+        "Why is machine learning (ML) useful in healthcare?",
+        "EEG signal",
+        "End-to-end model",
+        "Deploy on mobile apps for self-screening",
+        "Improving self-diagnosis",
+        "Identifies high-contact areas automatically",
+        "2300",
+        "EB in 2020",
+        "10800 EB in 2025",
+        "Multiplier: 4.7",
+        "Global data share: ~30%",
+        "▍",
+        "Critical challenges",
+        "▍ Conclusion and future for ML",
+        "Uncertainty: discrete distribution / consistent",
+        "Unfairness: imbalance performance in groups",
+        "Security: attacking risks or manipulating",
+        "Accountability: traceable responsibility",
+        "1. Safe, fair, understandable accountable ML models",
+        "2.",
+        "More evaluation label needed"
+      ],
+      "picture_count": 2
+    },
+    {
+      "slide": "slide3",
+      "text_runs": [
+        "▍",
+        "Critical challenges",
+        "▍ Conclusion and future for ML",
+        "Uncertainty: discrete distribution / consistent",
+        "Unfairness: imbalance performance in groups",
+        "Security: attacking risks or manipulating",
+        "Accountability: traceable responsibility",
+        "1. Safe, fair, understandable accountable ML models",
+        "2.",
+        "More evaluation label needed"
+      ],
+      "picture_count": 0
+    },
+    {
+      "slide": "slide4",
+      "text_runs": [
+        "Normal",
+        "Eeg",
+        "Awake Compared To Lennox-",
+        "gastaut",
+        "Syndrome |... 6CC",
+        "Build Heatmaps with Computer Vision: Unlock Insights",
+        "References",
+        "Tapping Into New Potential:",
+        "Realising",
+        "the Value of Data in the Healthcare Sector | L.E.K. Consulting"
+      ],
+      "picture_count": 0
+    },
+    {
+      "slide": "slide5",
+      "text_runs": [
+        "Q & A",
+        "Thank You"
+      ],
+      "picture_count": 0
+    }
+  ],
+  "selected_figures": [
+    "assets/selected_figures/image3.jpeg",
+    "assets/selected_figures/image4.jpeg",
+    "assets/selected_figures/image5.png"
+  ]
+}

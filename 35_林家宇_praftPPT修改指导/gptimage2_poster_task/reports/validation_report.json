@@ -1,0 +1,48 @@
+[
+  {
+    "file": "D:\\辅导\\35_林家宇_praftPPT修改指导\\gptimage2_poster_task\\slides\\slide01_local_preview.png",
+    "kind": "image",
+    "size": [
+      2560,
+      1440
+    ],
+    "ok": true
+  },
+  {
+    "file": "D:\\辅导\\35_林家宇_praftPPT修改指导\\poster_local_preview.png",
+    "kind": "image",
+    "size": [
+      2560,
+      1440
+    ],
+    "ok": true
+  },
+  {
+    "file": "D:\\辅导\\35_林家宇_praftPPT修改指导\\gptimage2_poster_task\\pptx\\poster_image_only_local_preview.pptx",
+    "kind": "pptx",
+    "slides": 1,
+    "ok": true,
+    "error": null
+  },
+  {
+    "file": "D:\\辅导\\35_林家宇_praftPPT修改指导\\gptimage2_poster_task\\pptx\\poster_layered_assets_preview.pptx",
+    "kind": "pptx",
+    "slides": 1,
+    "ok": true,
+    "error": null
+  },
+  {
+    "file": "D:\\辅导\\35_林家宇_praftPPT修改指导\\poster_image_only_local_preview.pptx",
+    "kind": "pptx",
+    "slides": 1,
+    "ok": true,
+    "error": null
+  },
+  {
+    "file": "D:\\辅导\\35_林家宇_praftPPT修改指导\\poster_layered_assets_preview.pptx",
+    "kind": "pptx",
+    "slides": 1,
+    "ok": true,
+    "error": null
+  }
+]

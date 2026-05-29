@@ -1,0 +1,49 @@
+Create ONE finished 16:9 academic poster PowerPoint slide as a polished raster page, 2560x1440 px.
+
+Topic and exact title:
+Machine Learning in Healthcare: Benefits, Risks and Trust
+Subtitle: Developing reliable models for diagnosis, prediction and clinical operations
+Author line: Lin Jiayu | ESS 102 Poster Presentation | ID: 24722015
+
+Design direction:
+Make it look like a high-quality academic conference poster condensed into one widescreen PPT page. It should feel modern, serious, medical, evidence-based, and visually rich. Use a clean white/light background with subtle medical-tech structure, restrained teal, deep navy, clinical green, and a small warm accent. Avoid a childish infographic look. Avoid huge empty spaces. Use a clear grid, strong alignment, compact modules, and enough information density.
+
+Composition:
+1. Top header band, about 13-16% slide height:
+   - Large title, strong hierarchy.
+   - Subtitle and author line smaller.
+   - Add a subtle abstract network/medical AI motif, not decorative clutter.
+2. Left column: Research Background + Why ML in Healthcare
+   Include concise readable bullets:
+   - Medical data is growing faster than manual review capacity.
+   - ML can analyze images, signals, lab results and symptoms at scale.
+   - Consistent decision support can improve screening, triage and workflow.
+   Include a data callout: Healthcare data growth: 2300 EB in 2020 ? 10800 EB in 2025, 4.7x increase, ~30% global data share.
+3. Center main area: Applications, three high-density cards/panels:
+   - Diagnosis: EEG signal analysis, epilepsy detection, multimodal diagnosis.
+   - Risk Prediction: cardiovascular disease risk, future risk estimation, early screening.
+   - Operation Support: high-contact area detection, workflow optimization, resource support.
+   Use the supplied reference images as visual inspiration/evidence blocks when appropriate, preserving aspect ratio. Do not stretch or deform them.
+4. Right column: Critical Challenges for Trustworthy ML
+   Four compact risk modules with icons:
+   - Uncertainty: model confidence and distribution shift.
+   - Fairness: unequal performance across patient groups.
+   - Security: adversarial attacks and data manipulation.
+   - Accountability: traceable responsibility and governance.
+5. Bottom band:
+   - Conclusion / Future Work: Safe, fair, understandable and accountable ML models require stronger validation, better labels, monitoring, and human oversight.
+   - References in very small but legible text: EEG signal source; computer vision heatmap source; L.E.K. Consulting healthcare data report.
+
+Text requirements:
+Use clean English text. Keep all text legible and professionally typeset. Do not invent random illegible filler. Do not misspell medical terms. Use compact but readable labels. Use real section headings: Research Background, Why ML Matters, Applications, Trust Challenges, Conclusion & Future Work, References.
+
+Visual asset decomposition friendliness:
+Design with separable layers in mind: background texture, header band, module cards, icons, arrows, data callouts, and figure frames should have clear boundaries so they can later be split into individual assets. Use clean shapes, panels, dividers, simple icons, and modular regions.
+
+Strict output constraints:
+- Exact 16:9 widescreen poster, 2560x1440 pixels.
+- It must be a single finished slide image, not multiple slides.
+- No mockup frame, no laptop, no hands, no 3D room, no photo of a poster on a wall.
+- No excessive empty area.
+- No dark full-background poster; keep it print-friendly.
+- Do not create a marketing landing page. This is an academic poster slide.
